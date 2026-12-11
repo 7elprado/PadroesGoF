@@ -22,7 +22,8 @@ Abra esta pasta no VS Code, aperte F5 e escolha:
 3. Organizar por mês
 
 ## Pelo terminal
-
 python3 main.py pasta_teste
+
 python3 resetar_teste.py
+
 python3 main.py pasta_teste --por mes
