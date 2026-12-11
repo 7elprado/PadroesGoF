@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Resetar pasta de teste",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/resetar_teste.py",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2. Organizar por tipo",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["${workspaceFolder}/pasta_teste"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3. Organizar por mês",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["${workspaceFolder}/pasta_teste", "--por", "mes"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
